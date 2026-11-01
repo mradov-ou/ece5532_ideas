@@ -48,9 +48,9 @@
         <scene>scene</scene>
         <ambient_light>0.4 0.4 0.4</ambient_light>
         <background_color>0.5 0.8 0.95</background_color>
-        <camera_pose>0 0 20 0 0.5 1.5707</camera_pose>
+        <camera_pose>0 -6 20 0 0.5 1.5707</camera_pose>
         <camera_clip>
-          <near>2.0</near>
+          <near>1.5</near>
           <far>5000</far>
         </camera_clip>
       </plugin>
@@ -113,9 +113,9 @@
             <specular>0.8 0.8 0.8 1</specular>
           </material>
         </visual>
-        <pose>0 100 0 0 -0 0</pose>
+        <pose>0 0 0 0 -0 0</pose>
         <inertial>
-          <pose>0 100 0 0 -0 0</pose>
+          <pose>0 0 0 0 -0 0</pose>
           <mass>1</mass>
           <inertia>
             <ixx>1</ixx>
@@ -128,7 +128,7 @@
         </inertial>
         <enable_wind>false</enable_wind>
       </link>
-      <pose>0 100 0 0 -0 0</pose>
+      <pose>0 0 0 0 -0 0</pose>
       <self_collide>false</self_collide>
     </model>
     <!-- -->
@@ -144,12 +144,506 @@
     <spherical_coordinates>
       <surface_model>EARTH_WGS84</surface_model>
       <world_frame_orientation>ENU</world_frame_orientation>
-      <latitude_deg>42.672</latitude_deg>
-      <longitude_deg>-83.215570</longitude_deg>
-      <elevation>0.0</elevation>
+      <latitude_deg>42.67200000</latitude_deg>
+      <longitude_deg>-83.21557000</longitude_deg>
+      <elevation>0.000</elevation>
       <heading_deg>0.0</heading_deg>
     </spherical_coordinates>
 
+      <model name="f7ba2741-2ed1-4441-9558-11809008701a">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>0 90 -0.045 0 0 0</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/intersection</uri>
+      </include>
+    </model>
+
+    <model name="3a9d23e0-b868-4fe2-b276-7b40f0df1c98">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>-7.10543e-15 180 -0.045 0 0 0</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/intersection</uri>
+      </include>
+    </model>
+
+    <model name="9e8ea551-4a9c-425f-901b-82b6111fde13">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>-100 370 -0.045 0 0 0</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/intersection</uri>
+      </include>
+    </model>
+
+    <model name="49bde322-92ab-4cc0-b4bc-c08a997d47f7">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>3.06162e-15 -2.84217e-14 -0.045 0 0 0</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/intersection</uri>
+      </include>
+    </model>
+
+    <model name="5af69209-54bb-4cd7-8a75-78b83af4ed5c">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>-100 460 -0.045 0 0 0</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/intersection</uri>
+      </include>
+    </model>
+
+    <model name="ed29f116-815d-40a0-afb3-a5d93320f727">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>160 370 -0.045 0 0 0</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/intersection</uri>
+      </include>
+    </model>
+
+    <model name="940f0614-7dca-43f5-bf42-f48dd7864491">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>160 280 -0.045 0 0 0</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/intersection</uri>
+      </include>
+    </model>
+
+    <model name="1e231035-96f4-4abd-9c0c-db194c78172b">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>270 370 -0.045 0 0 0</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/intersection</uri>
+      </include>
+    </model>
+
+    <model name="5b496056-a01d-4f11-8824-984a01d31a48">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>360 370 -0.045 0 0 0</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/intersection</uri>
+      </include>
+    </model>
+
+    <model name="c7eaade7-db9d-47ce-a5c0-9e7a3b6b9b58">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>270 280 -0.045 0 0 0</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/intersection</uri>
+      </include>
+    </model>
+
+    <model name="78fb2897-33cd-40e1-bda0-5e05fe257436">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>180 180 -0.045 0 0 0</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/intersection</uri>
+      </include>
+    </model>
+
+    <model name="fba0a495-ac93-4376-ac08-18d63a591080">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>180 90 -0.045 0 0 0</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/intersection</uri>
+      </include>
+    </model>
+
+    <model name="49d9fba0-7248-49ec-82e8-4bc7d1c839f7">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>90 90 -0.045 0 0 0</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/intersection</uri>
+      </include>
+    </model>
+
+    <model name="1600ac26-1cb2-4767-9d70-8b813cfaf061">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>90 180 -0.045 0 0 0</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/intersection</uri>
+      </include>
+    </model>
+
+    <model name="54bf6ab4-834d-45d1-b4dc-1155f975360e">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>-270 250 -0.045 0 0 0</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/intersection</uri>
+      </include>
+    </model>
+
+    <model name="cc68d9c4-d096-4464-b33f-5681a857f465">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>-180 250 -0.045 0 0 0</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/intersection</uri>
+      </include>
+    </model>
+
+    <model name="82c06cc3-44f8-4f01-9630-3626d1ac1dc0">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>20 90 -0.045 0 0 0</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
+      </include>
+    </model>
+
+    <model name="8789f706-bf3b-4bd9-ac2a-3f7375ce3690">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>110 90 -0.045 0 0 0</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
+      </include>
+    </model>
+
+    <model name="376a68fb-1b58-405c-9787-edba4edcdb51">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>110 180 -0.045 0 0 0</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
+      </include>
+    </model>
+
+    <model name="c4e5da1b-f2c4-477a-8ad0-ea2b645ebdf5">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>20 180 -0.045 0 0 0</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
+      </include>
+    </model>
+
+    <model name="989d3089-0659-4398-b344-c8775fab5e74">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>-50 250 -0.045 0 0 0</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/curved_road_50m</uri>
+      </include>
+    </model>
+
+    <model name="6f9b8b3b-ab41-45a3-9c7f-8db76eddbce0">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>-50 250 -0.045 0 0 3.14159265359</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/curved_road_50m</uri>
+      </include>
+    </model>
+
+    <model name="ed1769e7-46e0-42a4-a5aa-b6b4df109bc1">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>-100 300 -0.045 0 0 1.57079632679</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
+      </include>
+    </model>
+
+    <model name="31713ce9-8bd0-401f-ae44-c8bab4874397">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>-100 390 -0.045 0 0 1.57079632679</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
+      </include>
+    </model>
+
+    <model name="e738445c-93a1-49a4-9929-f4786abaa39e">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>-7.10543e-15 160 -0.045 0 0 -1.57079632679</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
+      </include>
+    </model>
+
+    <model name="be8a53c1-d513-4b68-aca7-36eee182cc38">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>90 160 -0.045 0 0 -1.57079632679</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
+      </include>
+    </model>
+
+    <model name="a6b36d07-f6fe-43cc-85e7-16464887f8a7">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>180 160 -0.045 0 0 -1.57079632679</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
+      </include>
+    </model>
+
+    <model name="10dd78ce-e46d-4eed-be5d-eacfc288f106">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>180 200 -0.045 0 0 1.57079632679</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/curved_road_50m</uri>
+      </include>
+    </model>
+
+    <model name="c50c79d1-8f8e-444d-8f9a-96fd854d3652">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>360 300 -0.045 0 0 -1.57079632679</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/curved_road_50m</uri>
+      </include>
+    </model>
+
+    <model name="45099136-d0d4-46fc-b729-d3eef0148809">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>360 350 -0.045 0 0 -1.57079632679</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
+      </include>
+    </model>
+
+    <model name="bf5667ce-3fe3-4865-8232-7c575ae0f293">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>280 250 -0.045 0 0 3.14159265359</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
+      </include>
+    </model>
+
+    <model name="84eccf60-cc23-4a4b-a74e-0d081c056899">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>300 250 -0.045 0 0 3.14159265359</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_20m</uri>
+      </include>
+    </model>
+
+    <model name="14da31f2-0670-4bc6-a1af-7ff0b2e60331">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>310 250 -0.045 0 0 3.14159265359</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_10m</uri>
+      </include>
+    </model>
+
+    <model name="2ba4db95-d843-4d22-825a-674c8e4fe0bd">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>340 370 -0.045 0 0 3.14159265359</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
+      </include>
+    </model>
+
+    <model name="414cc652-20b0-4ae1-b77b-ae2d3b51e18f">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>250 370 -0.045 0 0 3.14159265359</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
+      </include>
+    </model>
+
+    <model name="56eb8589-2fb9-4d9b-a484-81cc3588124f">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>250 280 -0.045 0 0 3.14159265359</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
+      </include>
+    </model>
+
+    <model name="a1b4aab9-5bbd-40c6-8073-4f5ced1eed55">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>200 280 -0.045 0 0 3.14159265359</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_20m</uri>
+      </include>
+    </model>
+
+    <model name="01303912-25e8-465b-853b-70f0935469b4">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>200 370 -0.045 0 0 3.14159265359</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_20m</uri>
+      </include>
+    </model>
+
+    <model name="0b607ad3-d492-460c-bb56-d2ef24cb7152">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>270 300 -0.045 0 0 1.57079632679</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
+      </include>
+    </model>
+
+    <model name="954f8223-4045-4181-9ecf-82d0e0a17b5c">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>160 300 -0.045 0 0 1.57079632679</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
+      </include>
+    </model>
+
+    <model name="5ce3eab2-6248-4031-82b4-49bcda8f0d5f">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>90 230 -0.045 0 0 1.57079632679</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/curved_road_50m</uri>
+      </include>
+    </model>
+
+    <model name="e42d5987-a146-4c02-a4de-1a5b9fce01d3">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>90 230 -0.045 0 0 -1.57079632679</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_20m</uri>
+      </include>
+    </model>
+
+    <model name="ce0b27c7-f3a5-4616-902c-fbfbfcf8fdbc">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>90 200 -0.045 0 0 1.57079632679</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_10m</uri>
+      </include>
+    </model>
+
+    <model name="30ff3a48-2382-4b04-af2c-9f4c49fdc9be">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>-80 370 -0.045 0 0 0</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_100m</uri>
+      </include>
+    </model>
+
+    <model name="4bdbbdc6-c054-490b-867e-64073ae30ce9">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>20 370 -0.045 0 0 0</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_100m</uri>
+      </include>
+    </model>
+
+    <model name="b8939e65-9e20-4d2e-ab20-cd2a5a3f9c22">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>120 370 -0.045 0 0 0</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_20m</uri>
+      </include>
+    </model>
+
+    <model name="62c1bb92-3654-4bec-a0d9-87bf0aecdc00">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>-270 270 -0.045 0 0 1.57079632679</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/curved_road_100m</uri>
+      </include>
+    </model>
+
+    <model name="c2ec0c8a-7200-453b-b957-e93d46f9324b">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>-120 370 -0.045 0 0 3.14159265359</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
+      </include>
+    </model>
+
+    <model name="e9cb7c75-d2a0-4579-aeee-54d585aec809">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>-200 250 -0.045 0 0 3.14159265359</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
+      </include>
+    </model>
+
+    <model name="d5e2e5e3-24f3-4a5d-a33a-525e201d3d75">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>-170 90 -0.045 0 0 3.14159265359</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/curved_road_100m</uri>
+      </include>
+    </model>
+
+    <model name="e8b67a04-70c5-43dd-bfea-720de46e1aea">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>-70 90 -0.045 0 0 3.14159265359</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_100m</uri>
+      </include>
+    </model>
+
+    <model name="fe7308ce-a1c2-4c65-ac74-3af2207a16b5">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>-20 90 -0.045 0 0 3.14159265359</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
+      </include>
+    </model>
+
+    <model name="2b64b31b-320a-4e72-a962-fe742580632d">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>-270 210 -0.045 0 0 -1.57079632679</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_20m</uri>
+      </include>
+    </model>
+
+    <model name="8147867f-7cf3-4519-bc1c-036b2bbea4be">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>-270 230 -0.045 0 0 -1.57079632679</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_20m</uri>
+      </include>
+    </model>
+
+    <model name="7c0336f9-568c-4e29-a66a-3221643c9c5a">
+      <static>true</static>
+      <self_collide>false</self_collide>
+      <pose>0 70 -0.045 0 0 -1.57079632679</pose>
+      <include merge="true">
+        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
+      </include>
+    </model>
     <model name="audibot">
       <self_collide>false</self_collide>
       <pose>2 10 0 0 0 1.57079632679</pose>
@@ -171,875 +665,5 @@
         </experimental:params>
       </include>
     </model>
-
-    <!-- Intersections -->
-    <model name="intersection0">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>0 0 0 0 0 0</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/intersection</uri>
-        <experimental:params>
-          <visual element_id="road::road_visual" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </visual>
-          <collision element_id="road::road_collision" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </collision>
-        </experimental:params>
-      </include>
-    </model>
-    <model name="intersection1">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>0 90 0 0 0 0</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/intersection</uri>
-        <experimental:params>
-          <visual element_id="road::road_visual" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </visual>
-          <collision element_id="road::road_collision" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </collision>
-        </experimental:params>
-      </include>
-    </model>
-    <model name="intersection2">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>0 180 0 0 0 0</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/intersection</uri>
-        <experimental:params>
-          <visual element_id="road::road_visual" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </visual>
-          <collision element_id="road::road_collision" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </collision>
-        </experimental:params>
-      </include>
-    </model>
-    <model name="intersection3">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>-100 370 0 0 0 0</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/intersection</uri>
-        <experimental:params>
-          <visual element_id="road::road_visual" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </visual>
-          <collision element_id="road::road_collision" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </collision>
-        </experimental:params>
-      </include>
-    </model>
-    <model name="intersection4">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>-100 460 0 0 0 0</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/intersection</uri>
-        <experimental:params>
-          <visual element_id="road::road_visual" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </visual>
-          <collision element_id="road::road_collision" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </collision>
-        </experimental:params>
-      </include>
-    </model>
-    <model name="intersection5">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>160 370 0 0 0 0</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/intersection</uri>
-        <experimental:params>
-          <visual element_id="road::road_visual" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </visual>
-          <collision element_id="road::road_collision" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </collision>
-        </experimental:params>
-      </include>
-    </model>
-    <model name="intersection6">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>160 280 0 0 0 0</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/intersection</uri>
-        <experimental:params>
-          <visual element_id="road::road_visual" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </visual>
-          <collision element_id="road::road_collision" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </collision>
-        </experimental:params>
-      </include>
-    </model>
-    <model name="intersection7">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>270 370 0 0 0 0</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/intersection</uri>
-        <experimental:params>
-          <visual element_id="road::road_visual" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </visual>
-          <collision element_id="road::road_collision" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </collision>
-        </experimental:params>
-      </include>
-    </model>
-    <model name="intersection8">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>360 370 0 0 0 0</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/intersection</uri>
-        <experimental:params>
-          <visual element_id="road::road_visual" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </visual>
-          <collision element_id="road::road_collision" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </collision>
-        </experimental:params>
-      </include>
-    </model>
-    <model name="intersection9">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>270 280 0 0 0 0</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/intersection</uri>
-        <experimental:params>
-          <visual element_id="road::road_visual" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </visual>
-          <collision element_id="road::road_collision" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </collision>
-        </experimental:params>
-      </include>
-    </model>
-    <model name="intersection10">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>180 180 0 0 0 0</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/intersection</uri>
-        <experimental:params>
-          <visual element_id="road::road_visual" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </visual>
-          <collision element_id="road::road_collision" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </collision>
-        </experimental:params>
-      </include>
-    </model>
-    <model name="intersection11">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>180 90 0 0 0 0</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/intersection</uri>
-        <experimental:params>
-          <visual element_id="road::road_visual" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </visual>
-          <collision element_id="road::road_collision" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </collision>
-        </experimental:params>
-      </include>
-    </model>
-    <model name="intersection12">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>90 90 0 0 0 0</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/intersection</uri>
-        <experimental:params>
-          <visual element_id="road::road_visual" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </visual>
-          <collision element_id="road::road_collision" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </collision>
-        </experimental:params>
-      </include>
-    </model>
-    <model name="intersection13">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>90 180 0 0 0 0</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/intersection</uri>
-        <experimental:params>
-          <visual element_id="road::road_visual" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </visual>
-          <collision element_id="road::road_collision" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </collision>
-        </experimental:params>
-      </include>
-    </model>
-    <model name="intersection14">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>-270 250 0 0 0 0</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/intersection</uri>
-        <experimental:params>
-          <visual element_id="road::road_visual" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </visual>
-          <collision element_id="road::road_collision" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </collision>
-        </experimental:params>
-      </include>
-    </model>
-    <model name="intersection15">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>-180 250 0 0 0 0</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/intersection</uri>
-        <experimental:params>
-          <visual element_id="road::road_visual" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </visual>
-          <collision element_id="road::road_collision" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/intersection.obj</uri>
-              </mesh>
-            </geometry>
-          </collision>
-        </experimental:params>
-      </include>
-    </model>
-
-    <!-- Road segments and intersection placeholders -->
-
-    <!-- 0 to 1 -->
-    <model name="road_segment0">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>0 20 0 0 0 1.57079632679</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
-        <experimental:params>
-          <visual element_id="road::road_visual" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/straight_road_50m/meshes/two_way_two_lane.obj</uri>
-              </mesh>
-            </geometry>
-          </visual>
-          <collision element_id="road::road_collision" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/straight_road_50m/meshes/two_way_two_lane.obj</uri>
-              </mesh>
-            </geometry>
-          </collision>
-        </experimental:params>
-      </include>
-    </model>
-
-    <!-- 1 to 2 -->
-    <model name="road_segment1">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>0 110 0 0 0 1.57079632679</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
-      </include>
-    </model>
-
-    <!-- 2 to 3 -->
-    <model name="road_segment2">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>-50 250 0 0 0 0</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/curved_road_50m</uri>
-      </include>
-    </model>
-    <model name="road_segment3">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>-50 250 0 0 0 3.14159265359</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/curved_road_50m</uri>
-      </include>
-    </model>
-    <model name="road_segment19">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>-100 300 0 0 0 1.57079632679</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
-      </include>
-    </model>
-
-    <!-- 1 to 14 -->
-    <model name="road_segment4">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>-20 90 0 0 0 3.14159265359</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/straight_road_100m</uri>
-      </include>
-    </model>
-    <model name="road_segment5">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>-120 90 0 0 0 3.14159265359</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
-      </include>
-    </model>
-    <model name="road_segment6">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>-170 90 0 0 0 3.14159265359</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/curved_road_100m</uri>
-      </include>
-    </model>
-    <model name="road_segment7">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>-270 190 0 0 0 1.57079632679</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/intersection</uri>
-        <experimental:params>
-          <visual element_id="road::road_visual" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/placeholder.obj</uri>
-              </mesh>
-            </geometry>
-          </visual>
-          <collision element_id="road::road_collision" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/placeholder.obj</uri>
-              </mesh>
-            </geometry>
-          </collision>
-        </experimental:params>
-      </include>
-    </model>
-
-    <!-- 14 to 15 -->
-    <model name="road_segment8">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>-250 250 0 0 0 0</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
-      </include>
-    </model>
-
-    <!-- 14 to 3 -->
-    <model name="road_segment9">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>-270 270 0 0 0 1.57079632679</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/curved_road_100m</uri>
-      </include>
-    </model>
-    <model name="road_segment10">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>-170 370 0 0 0 0</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
-      </include>
-    </model>
-
-    <!-- 3 to 4 -->
-    <model name="road_segment11">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>-100 390 0 0 0 1.57079632679</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
-      </include>
-    </model>
-
-    <!-- 3 to 5 -->
-    <model name="road_segment12">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>-80 370 0 0 0 0</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/straight_road_100m</uri>
-      </include>
-    </model>
-    <model name="road_segment13">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>20 370 0 0 0 0</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/straight_road_100m</uri>
-      </include>
-    </model>
-    <model name="road_segment14">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>120 370 0 0 0 0</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/intersection</uri>
-        <experimental:params>
-          <visual element_id="road::road_visual" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/half_placeholder.obj</uri>
-              </mesh>
-            </geometry>
-          </visual>
-          <collision element_id="road::road_collision" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/half_placeholder.obj</uri>
-              </mesh>
-            </geometry>
-          </collision>
-        </experimental:params>
-      </include>
-    </model>
-
-    <!-- 5 to 6 -->
-    <model name="road_segment15">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>160 350 0 0 0 -1.57079632679</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
-      </include>
-    </model>
-
-    <!-- 5 to 7 -->
-    <model name="road_segment16">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>180 370 0 0 0 0</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
-      </include>
-    </model>
-    <model name="road_segment17">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>230 370 0 0 0 0</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/intersection</uri>
-        <experimental:params>
-          <visual element_id="road::road_visual" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/half_placeholder.obj</uri>
-              </mesh>
-            </geometry>
-          </visual>
-          <collision element_id="road::road_collision" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/half_placeholder.obj</uri>
-              </mesh>
-            </geometry>
-          </collision>
-        </experimental:params>
-      </include>
-    </model>
-
-    <!-- 7 to 8 -->
-    <model name="road_segment18">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>290 370 0 0 0 0</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
-      </include>
-    </model>
-
-    <!-- 7 to 9 -->
-    <model name="road_segment20">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>270 350 0 0 0 -1.57079632679</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
-      </include>
-    </model>
-
-    <!-- 2 to 13 -->
-    <model name="road_segment21">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>20 180 0 0 0 0</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
-      </include>
-    </model>
-
-    <!-- 13 to 10 -->
-    <model name="road_segment22">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>110 180 0 0 0 0</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
-      </include>
-    </model>
-
-    <!-- 13 to 12 -->
-    <model name="road_segment23">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>90 160 0 0 0 -1.57079632679</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
-      </include>
-    </model>
-
-    <!-- 10 to 11 -->
-    <model name="road_segment24">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>180 160 0 0 0 -1.57079632679</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
-      </include>
-    </model>
-
-    <!-- 12 to 11 -->
-    <model name="road_segment25">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>110 90 0 0 0 0</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
-      </include>
-    </model>
-
-    <!-- 6 to 9 -->
-    <model name="road_segment26">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>180 280 0 0 0 0</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
-      </include>
-    </model>
-    <model name="road_segment35">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>230 280 0 0 0 0</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/intersection</uri>
-        <experimental:params>
-          <visual element_id="road::road_visual" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/half_placeholder.obj</uri>
-              </mesh>
-            </geometry>
-          </visual>
-          <collision element_id="road::road_collision" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/half_placeholder.obj</uri>
-              </mesh>
-            </geometry>
-          </collision>
-        </experimental:params>
-      </include>
-    </model>
-
-    <!-- 6 to 13 -->
-    <model name="road_segment27">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>90 230 0 0 0 1.57079632679</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/curved_road_50m</uri>
-      </include>
-    </model>
-    <model name="road_segment28">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>90 230 0 0 0 -1.57079632679</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/intersection</uri>
-        <experimental:params>
-          <visual element_id="road::road_visual" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/half_placeholder.obj</uri>
-              </mesh>
-            </geometry>
-          </visual>
-          <collision element_id="road::road_collision" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/half_placeholder.obj</uri>
-              </mesh>
-            </geometry>
-          </collision>
-        </experimental:params>
-      </include>
-    </model>
-    <model name="road_segment29">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>90 200 0 0 0 1.57079632679</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/intersection</uri>
-        <experimental:params>
-          <visual element_id="road::road_visual" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/quarter_placeholder.obj</uri>
-              </mesh>
-            </geometry>
-          </visual>
-          <collision element_id="road::road_collision" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/quarter_placeholder.obj</uri>
-              </mesh>
-            </geometry>
-          </collision>
-        </experimental:params>
-      </include>
-    </model>
-
-    <!-- 8 to 10 -->
-    <model name="road_segment30">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>360 350 0 0 0 -1.57079632679</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
-      </include>
-    </model>
-    <model name="road_segment31">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>360 300 0 0 0 -1.57079632679</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/curved_road_50m</uri>
-      </include>
-    </model>
-    <model name="road_segment32">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>310 250 0 0 0 3.14159265359</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/intersection</uri>
-        <experimental:params>
-          <visual element_id="road::road_visual" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/placeholder.obj</uri>
-              </mesh>
-            </geometry>
-          </visual>
-          <collision element_id="road::road_collision" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/placeholder.obj</uri>
-              </mesh>
-            </geometry>
-          </collision>
-        </experimental:params>
-      </include>
-    </model>
-    <model name="road_segment33">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>270 250 0 0 0 3.14159265359</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/intersection</uri>
-        <experimental:params>
-          <visual element_id="road::road_visual" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/placeholder.obj</uri>
-              </mesh>
-            </geometry>
-          </visual>
-          <collision element_id="road::road_collision" action="modify">
-            <geometry>
-              <mesh>
-                <uri>package://ece5532_gazebo/models/intersection/meshes/placeholder.obj</uri>
-              </mesh>
-            </geometry>
-          </collision>
-        </experimental:params>
-      </include>
-    </model>
-    <model name="road_segment34">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>180 200 0 0 0 1.57079632679</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/curved_road_50m</uri>
-      </include>
-    </model>
-
-    <!-- 1 to 12 -->
-    <model name="road_segment">
-      <static>true</static>
-      <self_collide>false</self_collide>
-      <pose>20 90 0 0 0 0</pose>
-      <include merge="true">
-        <uri>package://ece5532_gazebo/models/straight_road_50m</uri>
-      </include>
-    </model>
-  </world>
+</world>
 </sdf>
