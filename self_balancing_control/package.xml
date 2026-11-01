@@ -6,7 +6,7 @@
     Self-balancing robot control starting point
   </description>
   <maintainer email="mtradovn@oakland.edu">Micho Radovnikovich</maintainer>
-  <license>BSD2</license>
+  <license>BSD</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
   <depend>rclcpp</depend>
