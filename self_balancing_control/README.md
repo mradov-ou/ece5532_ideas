@@ -137,7 +137,7 @@ $$
     \begin{array}{l}
         \dot{x}_1 = \dfrac{1}{1-\alpha\cos^2x_2}\left(-\alpha{g}\sin{x_2}\cos{x_2} + \gamma{x_3^2}\sin{x_2}+\phi F_x\right)\\~\\
         \dot{x}_2 = x_3 \\~\\
-        \dot{x}_3 = \dfrac{1}{1-\alpha\cos^2x_2}\left(-\alpha x_3^2\sin{x_2} - \beta F_x\cos x_2 + \sigma\sin x_2\right) & ~
+        \dot{x}_3 = \dfrac{1}{1-\alpha\cos^2x_2}\left(-\alpha x_3^2\sin{x_2}\cos{x_2} - \beta F_x\cos x_2 + \sigma\sin x_2\right) & ~
     \end{array}
 \right.
 $$
